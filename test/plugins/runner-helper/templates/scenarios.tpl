@@ -52,8 +52,10 @@ else
     [[ $status -ne 0 ]] && docker logs ${validator_container_id} >&2
     docker logs ${service_container_name} > {{.Context.WorkSpaceDir}}/logs/service.log
 
-    docker-compose -p ${project_name} -f {{.DockerComposeFilePath}} kill
-    docker-compose -p ${project_name} -f {{.DockerComposeFilePath}} rm -f
+    # Teardown must not change the result: the validator has already exited, and
+    # Docker Compose v2+ can fail to kill a container that stops during the call.
+    docker-compose -p ${project_name} -f {{.DockerComposeFilePath}} kill || true
+    docker-compose -p ${project_name} -f {{.DockerComposeFilePath}} rm -f -s
 fi
 
 exit $status
