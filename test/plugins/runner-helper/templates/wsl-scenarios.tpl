@@ -117,8 +117,10 @@ else
         docker logs --tail 200 "$name" || true >&2
     done
 
-    docker-compose -p ${project_name} -f "docker-compose.yml" kill
-    docker-compose -p ${project_name} -f "docker-compose.yml" rm -f
+    # Teardown must not change the result: the validator has already exited, and
+    # Docker Compose v2+ can fail to kill a container that stops during the call.
+    docker-compose -p ${project_name} -f "docker-compose.yml" kill || true
+    docker-compose -p ${project_name} -f "docker-compose.yml" rm -f -s
 fi
 
 exit $status
