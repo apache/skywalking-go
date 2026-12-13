@@ -9,7 +9,7 @@ require (
 	github.com/dubbogo/grpc-go v1.42.9 // indirect
 	github.com/dubbogo/triple v1.1.8 // indirect
 	github.com/envoyproxy/protoc-gen-validate v1.3.3 // indirect
-	github.com/klauspost/compress v1.18.7 // indirect
+	github.com/klauspost/compress v1.20.2 // indirect
 	github.com/pierrec/lz4/v4 v4.1.15 // indirect
 	github.com/segmentio/kafka-go v0.4.43 // indirect
 	github.com/stretchr/objx v0.5.2 // indirect
