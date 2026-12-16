@@ -25,17 +25,17 @@ jobs:
     runs-on: ubuntu-latest
     timeout-minutes: 60
     steps:
-      - name: Set up Go 1.26
-        uses: actions/setup-go@v7
-        with:
-          go-version: 1.26
-          cache: false
       - name: Check out code into the Go module directory
         uses: actions/checkout@v7
         with:
           submodules: true
       - name: Check License
-        uses: apache/skywalking-eyes@9bd5feb86b5817aa6072b008f9866a2c3bbc8587
+        uses: apache/skywalking-eyes@a196742f472feaffafea537ce5a2a4c3c53a8de4 # v0.9.0
+      - name: Set up Go 1.26
+        uses: actions/setup-go@v7
+        with:
+          go-version: 1.26
+          cache: false
       - name: Test
         run: make test
       - name: Test Race
