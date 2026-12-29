@@ -69,7 +69,7 @@ These settings are typically found under the `reporter.kafka` section in `agent.
     The Kafka topic for management-related messages (e.g., potentially for configurations or commands in future use).
     *   Environment Variable: `SW_AGENT_REPORTER_KAFKA_TOPIC_MANAGEMENT`
     *   YAML: `reporter.kafka.topic_management`
-    *   Example: `skywalking-management`
+    *   Example: `skywalking-managements`
 
 
 ### Advanced Kafka Configuration
@@ -86,22 +86,22 @@ These options allow fine-tuning of the Kafka producer behavior. They can also be
 *   **Batch Size:**
     The maximum number of messages batched before being sent to a partition.
     *   Environment Variable: `SW_AGENT_REPORTER_KAFKA_BATCH_SIZE`
-    *   YAML: `reporter.kafka.batchSize`
+    *   YAML: `reporter.kafka.batch_size`
     *   Default: `1000`
 
 
 *   **Batch Bytes:**
     The maximum total bytes batched before being sent to a partition.
     *   Environment Variable: `SW_AGENT_REPORTER_KAFKA_BATCH_BYTES`
-    *   YAML: `reporter.kafka.batchBytes`
+    *   YAML: `reporter.kafka.batch_bytes`
     *   Default: `1048576` (1MB)
 
 
 *   **Batch Timeout:**
-    The maximum time the producer will wait before sending a batch, even if `batchSize` or `batchBytes` is not met. (e.g., "1s", "500ms").
-    *   Environment Variable: `SW_AGENT_REPORTER_KAFKA_BATCH_TIMEOUT`
-    *   YAML: `reporter.kafka.batchTimeout`
-    *   Default: `1s` (1 second)
+    The maximum time in milliseconds the producer will wait before sending a batch, even if `batch_size` or `batch_bytes` is not met. The value must be a number without a unit, e.g. `500`.
+    *   Environment Variable: `SW_AGENT_REPORTER_KAFKA_BATCH_TIMEOUT_MILLIS`
+    *   YAML: `reporter.kafka.batch_timeout_millis`
+    *   Default: `1000` (1 second)
 
 
 *   **Acknowledgement (Acks):**

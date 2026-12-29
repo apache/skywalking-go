@@ -17,9 +17,9 @@ If there are multiple different logging systems in your current application, the
 
 The configuration information is as follows:
 
-| Name      | Environment Key | Default Value | Description                                                                           |
-|-----------|-----------------|---------------|---------------------------------------------------------------------------------------|
-| log.type  | SW_LOG_TYPE     | auto          | The type of logging system. It currently supports `auto`, `logrus`, `zap`, and `std`. |
+| Name      | Environment Key   | Default Value | Description                                                                           |
+|-----------|-------------------|---------------|---------------------------------------------------------------------------------------|
+| log.type  | SW_AGENT_LOG_TYPE | auto          | The type of logging system. It currently supports `auto`, `logrus`, `zap`, and `std`. |
 
 ## Agent with Logging system
 
@@ -76,7 +76,7 @@ The Agent would report the following two types of logs to the SkyWalking backend
 
 The current configuration options available are as follows:
 
-| Name                    | Environment Key            | Default Value | Description                                                                                                                                                    |
-|-------------------------|----------------------------|---------------|----------------------------------------------------------------------------------------------------------------------------------------------------------------|
-| log.reporter.enable     | SW_LOG_REPORTER_ENABLE     | true          | Whether to enable log reporting.                                                                                                                               |
-| log.reporter.label_keys | SW_LOG_REPORTER_LABEL_KEYS |               | **By default, all fields are not reported.** To specify the fields that need to be reported, please provide a comma-separated list of configuration item keys. |
+| Name                    | Environment Key                  | Default Value | Description                                                                                                                                                    |
+|-------------------------|----------------------------------|---------------|----------------------------------------------------------------------------------------------------------------------------------------------------------------|
+| log.reporter.enable     | SW_AGENT_LOG_REPORTER_ENABLE     | true          | Whether to enable log reporting.                                                                                                                               |
+| log.reporter.label_keys | SW_AGENT_LOG_REPORTER_LABEL_KEYS |               | **By default, all fields are not reported.** To specify the fields that need to be reported, please provide a comma-separated list of configuration item keys. |
