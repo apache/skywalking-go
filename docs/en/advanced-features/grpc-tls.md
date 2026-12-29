@@ -26,8 +26,8 @@ We need the following files:
 |-------------------------------------------------|---------------------------------------------------|---------------|---------------------------------------------------------------------|
 | reporter.grpc.tls.enable                        | SW_AGENT_REPORTER_GRPC_TLS_ENABLE                 | TLS/mTLS      | Enable (m)TLS on the gRPC reporter.                                 |
 | reporter.grpc.tls.ca_path                       | SW_AGENT_REPORTER_GRPC_TLS_CA_PATH                | TLS           | The path of the CA certificate file. eg: `/path/to/ca.cert`.        |
-| reporter.grpc.tls.client.key_path               | SW_AGENT_REPORTER_GRPC_TLS_CLIENT_KEY_PATH        | mTLS          | The path of the client private key file, eg: `/path/to/client.pem`. |
-| reporter.grpc.tls.client.client_cert_chain_path | SW_AGENT_REPORTER_GRPC_TLS_CLIENT_CERT_CHAIN_PATH | mTLS          | The path of the client certificate file, eg: `/path/to/client.crt`. |
+| reporter.grpc.tls.client_key_path               | SW_AGENT_REPORTER_GRPC_TLS_CLIENT_KEY_PATH        | mTLS          | The path of the client private key file, eg: `/path/to/client.pem`. |
+| reporter.grpc.tls.client_cert_chain_path        | SW_AGENT_REPORTER_GRPC_TLS_CLIENT_CERT_CHAIN_PATH | mTLS          | The path of the client certificate file, eg: `/path/to/client.crt`. |
 | reporter.grpc.tls.insecure_skip_verify          | SW_AGENT_REPORTER_GRPC_TLS_INSECURE_SKIP_VERIFY   | TLS/mTLS      | Skip the server certificate and domain name verification.           |
 
 ## Multi-address backends

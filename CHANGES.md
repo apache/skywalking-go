@@ -24,6 +24,7 @@ Release Notes.
 * Update the Go versions of the published base images in `docs/en/setup/docker.md` to Go 1.26 and Go 1.27.
 * Describe in `docs/en/development-and-contribution/write-plugin-testing.md` how each plugin test case pins its framework version and builds outside the repository workspace, and document the `toolkit` and `excepted-file` options.
 * Describe the sampling policy in `docs/en/agent/tracing-metrics-logging.md`: `agent.sampler` applies only to the traces that a service starts, and a request with a valid upstream `sw8` header is always traced. Fix the environment key of `agent.sampler` there, which is `SW_AGENT_SAMPLE`, not `SW_AGENT_SAMPLER`.
+* Fix the configuration names and defaults in the documentation that do not match `agent.default.yaml`: the environment keys of `log.type`, `log.reporter.enable`, and `log.reporter.label_keys`, the YAML keys of the gRPC mTLS files, and the names, unit, and defaults of the Kafka reporter options.
 
 #### Bug Fixes
 

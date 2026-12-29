@@ -11,7 +11,7 @@ The Go Agent would be identified by the SkyWalking backend after startup and mai
 
 | Name                    | Environment Key | Default Value          | Description                                                                                                                               |
 |-------------------------|-----------------|------------------------|-------------------------------------------------------------------------------------------------------------------------------------------|
-| agent.service_name      | SW_AGENT_NAME   | Your_Application_Name  | The name of the service which showed in UI.                                                                                               |
+| agent.service_name      | SW_AGENT_NAME   | Your_ApplicationName   | The name of the service which showed in UI.                                                                                               |
 | agent.instance_env_name |                 | SW_AGENT_INSTANCE_NAME | To obtain the environment variable key for the instance name, if it cannot be obtained, an instance name will be automatically generated. |
 
 ## Tracing
